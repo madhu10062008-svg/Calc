@@ -337,7 +337,8 @@ document.addEventListener("keydown", function(event) {
 });
 ```
 ## OUTPUT:
-<img width="837" height="468" alt="cal" src="https://github.com/user-attachments/assets/0d37d479-9dd1-4cd4-b66f-e85f8f94de51" />
+<img width="1462" height="692" alt="Screenshot 2026-12-07 154843" src="https://github.com/user-attachments/assets/a1f93743-02dd-41ec-ad78-b15a7f895053" />
+
 
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
