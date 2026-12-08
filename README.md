@@ -337,7 +337,8 @@ document.addEventListener("keydown", function(event) {
 });
 ```
 ## OUTPUT:
-<img width="1462" height="692" alt="Screenshot 2026-12-07 154843" src="https://github.com/user-attachments/assets/a1f93743-02dd-41ec-ad78-b15a7f895053" />
+<img width="1593" height="802" alt="image" src="https://github.com/user-attachments/assets/03001717-f30b-487e-86b2-c2a2e15a6c8d" />
+
 
 
 ## RESULT:
